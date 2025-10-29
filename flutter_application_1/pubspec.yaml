@@ -1,0 +1,43 @@
+name: flutter_application_1
+description: A new Flutter project.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Ganti dengan versi Dart/Flutter Anda
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Tambahan untuk tugas:
+  carousel_slider: ^5.1.1 
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# Bagian FLUTTER: Tempat Anda mendaftarkan aset gambar
+flutter:
+  uses-material-design: true
+
+  # Tambahkan ASET GAMBAR di sini
+  assets:
+    - assets/spiderman.jpg
+    - assets/starwars.jpg
+    - assets/open2eimer.jpg
+    - assets/ballerina.jpg
+    - assets/disney.jpg
+    - assets/harrypotter.jpg
+    - assets/joker.jpg
+    - assets/twowstreet.jpg
+    - assets/zootopia.jpg
+    - assets/deadpoolwolverine.jpg
+    # Jika Anda ingin mendaftarkan setiap file secara spesifik, gunakan:
+    # - assets/deadpool_wolverine.jpg
+    # - assets/bad_boys.jpg
+    # Tetapi mendaftarkan folder 'assets/' (seperti di atas) lebih praktis.
